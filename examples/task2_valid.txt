@@ -1,0 +1,5 @@
+Records: 3, threads requested: 8, threads used: 3
+Sequential: 0.000100 ms
+Parallel:   0.665043 ms
+Invalid timestamps:
+Invalid count: 0

@@ -1,0 +1,18 @@
+ASCII race (1 threads)
+Thread 1 [~.......]
+Thread 1 [~x......]
+Thread 1 [~x-.....]
+Thread 1 [~x-~....]
+Thread 1 [~x-~7...]
+Thread 1 [~x-~7F..]
+Thread 1 [~x-~7FE.]
+Thread 1 [~x-~7FE_] finish #1
+
+Synchronization (1 threads, 10000 rounds per thread, median of 5 runs)
+Primitive        Time, us
+Mutex               93.73
+Semaphore         1123.04
+Barrier             91.08
+SpinLock            37.71
+SpinWait            38.06
+Monitor            174.34

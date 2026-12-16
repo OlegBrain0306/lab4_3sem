@@ -1,0 +1,13 @@
+Records: 12, threads requested: 4, threads used: 4
+Sequential: 0.000170 ms
+Parallel:   1.027468 ms
+Invalid timestamps:
+3: "10:100:10"
+4: "24:00:00"
+5: "12:11:60"
+7: "-1:00:00"
+8: "05:-1:00"
+9: "abc"
+10: "12:34"
+11: "12:34:56:78"
+Invalid count: 8

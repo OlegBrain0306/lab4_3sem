@@ -1,0 +1,42 @@
+ASCII race (4 threads)
+Thread 1 [~.......]
+Thread 2 [2.......]
+Thread 3 ['.......]
+Thread 2 [2x......]
+Thread 4 [u.......]
+Thread 1 [~x......]
+Thread 3 ['o......]
+Thread 2 [2xz.....]
+Thread 1 [~x-.....]
+Thread 4 [u1......]
+Thread 3 ['o,.....]
+Thread 2 [2xzN....]
+Thread 1 [~x-~....]
+Thread 1 [~x-~7...]
+Thread 3 ['o,V....]
+Thread 2 [2xzN?...]
+Thread 4 [u1q.....]
+Thread 1 [~x-~7F..]
+Thread 2 [2xzN?/..]
+Thread 1 [~x-~7FE.]
+Thread 4 [u1qZ....]
+Thread 2 [2xzN?/b.]
+Thread 3 ['o,VJ...]
+Thread 1 [~x-~7FE_] finish #1
+Thread 2 [2xzN?/b,] finish #2
+Thread 4 [u1qZY...]
+Thread 3 ['o,VJ"..]
+Thread 4 [u1qZY...]
+Thread 3 ['o,VJ"$.]
+Thread 3 ['o,VJ"$8] finish #3
+Thread 4 [u1qZY.6.]
+Thread 4 [u1qZY.6b] finish #4
+
+Synchronization (4 threads, 10000 rounds per thread, median of 5 runs)
+Primitive        Time, us
+Mutex              633.17
+Semaphore         3441.76
+Barrier         180662.51
+SpinLock           464.77
+SpinWait           433.23
+Monitor           2828.33
